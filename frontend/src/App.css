@@ -1,0 +1,15 @@
+:root{
+  --gradient: {
+    white,
+    pink,
+    gold
+  }
+}
+.App{
+  background-color: white;
+
+}
+.content{
+  color: black;
+
+}
